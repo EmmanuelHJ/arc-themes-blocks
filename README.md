@@ -122,3 +122,7 @@ This work is licensed under a
 [cc-by-image]: https://licensebuttons.net/l/by-nc-nd/3.0/88x31.png
 [cc-by-shield]: https://img.shields.io/badge/License-CC%20BY--NC--ND%204.0-lightgrey.svg
 
+## Technologies and structure
+
+- **Languages and tools:** JavaScript, React, Lerna, Storybook y Jest.
+- **Observed pattern:** Monorepositorio de paquetes de bloques reutilizables.
